@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.neoscoder.signora.feature.onboarding-release-52:/layout/notification_template_part_chronometer.xml",
+        "source": "com.neoscoder.signora.feature.onboarding-core-1.16.0-37:/layout/notification_template_part_chronometer.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.feature.onboarding-release-52:/layout/ime_base_split_test_activity.xml",
+        "source": "com.neoscoder.signora.feature.onboarding-core-1.16.0-37:/layout/ime_base_split_test_activity.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.feature.onboarding-release-52:/layout/ime_secondary_split_test_activity.xml",
+        "source": "com.neoscoder.signora.feature.onboarding-core-1.16.0-37:/layout/ime_secondary_split_test_activity.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.feature.onboarding-release-52:/layout/notification_template_part_time.xml",
+        "source": "com.neoscoder.signora.feature.onboarding-core-1.16.0-37:/layout/notification_template_part_time.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.feature.onboarding-release-52:/layout/custom_dialog.xml",
+        "source": "com.neoscoder.signora.feature.onboarding-core-1.16.0-37:/layout/custom_dialog.xml"
+    }
+]

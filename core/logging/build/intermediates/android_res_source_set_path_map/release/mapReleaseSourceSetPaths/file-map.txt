@@ -1,0 +1,9 @@
+com.neoscoder.signora.core.logging-pngs-0 /Users/bellal/Documents/Projects/Android/Signora/core/logging/build/generated/res/pngs/release
+com.neoscoder.signora.core.logging-updated_navigation_xml-1 /Users/bellal/Documents/Projects/Android/Signora/core/logging/build/generated/updated_navigation_xml/release
+com.neoscoder.signora.core.logging-mergeReleaseResources-2 /Users/bellal/Documents/Projects/Android/Signora/core/logging/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.neoscoder.signora.core.logging-mergeReleaseResources-3 /Users/bellal/Documents/Projects/Android/Signora/core/logging/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.neoscoder.signora.core.logging-release-4 /Users/bellal/Documents/Projects/Android/Signora/core/logging/build/intermediates/merged_res/release/mergeReleaseResources
+com.neoscoder.signora.core.logging-release-5 /Users/bellal/Documents/Projects/Android/Signora/core/logging/build/intermediates/packaged_res/release/packageReleaseResources
+com.neoscoder.signora.core.logging-main-6 /Users/bellal/Documents/Projects/Android/Signora/core/logging/src/main/res
+com.neoscoder.signora.core.logging-release-7 /Users/bellal/Documents/Projects/Android/Signora/core/logging/src/release/res
+gradleHome-0 /Users/bellal/.gradle

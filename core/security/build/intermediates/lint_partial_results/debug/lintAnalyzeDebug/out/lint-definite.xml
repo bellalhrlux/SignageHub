@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="incidents">
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?">
+        <fix-composite
+            description="Replace with the edit extension function"
+            family="Replace with the edit extension function"
+            robot="true"
+            independent="true">
+            <fix-replace
+                description="Replace with edit"
+                robot="true"
+                independent="true"
+                oldString="edit("
+                replacement="edit"
+                reformat="value"
+                imports="androidx.core.content.edit"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="1442"
+                    endOffset="1447"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with  {"
+                robot="true"
+                independent="true"
+                oldString=")"
+                replacement=" {"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="1447"
+                    endOffset="1448"/>
+            </fix-replace>
+            <fix-replace
+                description="Delete &quot;.&quot;"
+                robot="true"
+                independent="true"
+                oldString="."
+                replacement=""
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="1448"
+                    endOffset="1449"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with }"
+                robot="true"
+                independent="true"
+                oldString=".apply()"
+                replacement="}"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="1472"
+                    endOffset="1480"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+            line="39"
+            column="9"
+            startOffset="1436"
+            endLine="39"
+            endColumn="21"
+            endOffset="1448"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?">
+        <fix-composite
+            description="Replace with the edit extension function"
+            family="Replace with the edit extension function"
+            robot="true"
+            independent="true">
+            <fix-replace
+                description="Replace with edit"
+                robot="true"
+                independent="true"
+                oldString="edit("
+                replacement="edit"
+                reformat="value"
+                imports="androidx.core.content.edit"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2159"
+                    endOffset="2164"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with  {"
+                robot="true"
+                independent="true"
+                oldString=")"
+                replacement=" {"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2164"
+                    endOffset="2165"/>
+            </fix-replace>
+            <fix-replace
+                description="Delete &quot;.&quot;"
+                robot="true"
+                independent="true"
+                oldString="."
+                replacement=""
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2165"
+                    endOffset="2166"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with }"
+                robot="true"
+                independent="true"
+                oldString=".apply()"
+                replacement="}"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2177"
+                    endOffset="2185"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+            line="57"
+            column="9"
+            startOffset="2153"
+            endLine="57"
+            endColumn="21"
+            endOffset="2165"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?">
+        <fix-composite
+            description="Replace with the edit extension function"
+            family="Replace with the edit extension function"
+            robot="true"
+            independent="true">
+            <fix-replace
+                description="Replace with edit"
+                robot="true"
+                independent="true"
+                oldString="edit("
+                replacement="edit"
+                reformat="value"
+                imports="androidx.core.content.edit"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2234"
+                    endOffset="2239"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with  {"
+                robot="true"
+                independent="true"
+                oldString=")"
+                replacement=" {"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2239"
+                    endOffset="2240"/>
+            </fix-replace>
+            <fix-replace
+                description="Delete &quot;.&quot;"
+                robot="true"
+                independent="true"
+                oldString="."
+                replacement=""
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2240"
+                    endOffset="2241"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with }"
+                robot="true"
+                independent="true"
+                oldString=".apply()"
+                replacement="}"
+                priority="0">
+                <range
+                    file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+                    startOffset="2248"
+                    endOffset="2256"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:core:security*debug*MAIN*sourceProvider*0*javaDir*0}/com/neoscoder/signora/core/security/KeystoreSecureStorage.kt"
+            line="61"
+            column="9"
+            startOffset="2228"
+            endLine="61"
+            endColumn="21"
+            endOffset="2240"/>
+    </incident>
+
+</incidents>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.neoscoder.signora.core.network.fake.FakeSyncRemoteDataSourceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-08-17T04:22:48.561Z" hostname="MAC-BELLAL-HOSSAIN-X.local" time="0.007">
+  <properties/>
+  <testcase name="content-menu version bumps every third manifest poll" classname="com.neoscoder.signora.core.network.fake.FakeSyncRemoteDataSourceTest" time="0.004"/>
+  <testcase name="manifest includes a checksum for content backed by a locally-available asset" classname="com.neoscoder.signora.core.network.fake.FakeSyncRemoteDataSourceTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

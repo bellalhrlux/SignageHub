@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.neoscoder.signora.feature.onboarding.OnboardingViewModel

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.neoscoder.signora.core.network.fake.FakeDeviceRemoteDataSourceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-08-17T04:22:48.436Z" hostname="MAC-BELLAL-HOSSAIN-X.local" time="0.124">
+  <properties/>
+  <testcase name="acknowledging a command succeeds when not simulating a failure" classname="com.neoscoder.signora.core.network.fake.FakeDeviceRemoteDataSourceTest" time="0.118"/>
+  <testcase name="every 4th call simulates an authentication failure" classname="com.neoscoder.signora.core.network.fake.FakeDeviceRemoteDataSourceTest" time="0.003"/>
+  <testcase name="calls that aren't simulated failures succeed" classname="com.neoscoder.signora.core.network.fake.FakeDeviceRemoteDataSourceTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

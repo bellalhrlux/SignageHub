@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.neoscoder.signora.core.data.mapper.ContentMapperTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-17T03:52:37.320Z" hostname="MAC-BELLAL-HOSSAIN-X.local" time="0.005">
+  <properties/>
+  <testcase name="domain to entity to domain round trip preserves all fields" classname="com.neoscoder.signora.core.data.mapper.ContentMapperTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

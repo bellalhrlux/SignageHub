@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.neoscoder.signora.core.network.fake.FakeBackendDataTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-08-17T04:22:48.423Z" hostname="MAC-BELLAL-HOSSAIN-X.local" time="0.012">
+  <properties/>
+  <testcase name="acknowledging a command clears it so a new one can be issued later" classname="com.neoscoder.signora.core.network.fake.FakeBackendDataTest" time="0.006"/>
+  <testcase name="issues a command every 4th heartbeat and stops once one is pending" classname="com.neoscoder.signora.core.network.fake.FakeBackendDataTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

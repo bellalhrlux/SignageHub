@@ -1,0 +1,2 @@
+com.neoscoder.signora.core.device
+xml device_admin

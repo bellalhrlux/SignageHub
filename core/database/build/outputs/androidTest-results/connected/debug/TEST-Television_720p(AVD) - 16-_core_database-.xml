@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="0.556" timestamp="2026-08-16T11:16:29" hostname="localhost">
+  <testsuite name="com.neoscoder.signora.core.database.PlaylistDaoTest" tests="1" failures="0" errors="0" skipped="0" time="0.073" timestamp="2026-08-16T11:16:29" hostname="localhost">
+    <properties>
+      <property name="device" value="Television_720p(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":core:database" />
+    </properties>
+    <testcase name="observeWithItems_returnsItemsSortedByPosition" classname="com.neoscoder.signora.core.database.PlaylistDaoTest" time="0.073" />
+  </testsuite>
+  <testsuite name="com.neoscoder.signora.core.database.UpsertPreservesForeignKeyChildrenTest" tests="1" failures="0" errors="0" skipped="0" time="0.002" timestamp="2026-08-16T11:16:29" hostname="localhost">
+    <properties>
+      <property name="device" value="Television_720p(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":core:database" />
+    </properties>
+    <testcase name="reUpsertingAMediaFileDoesNotDeleteContentThatReferencesIt" classname="com.neoscoder.signora.core.database.UpsertPreservesForeignKeyChildrenTest" time="0.002" />
+  </testsuite>
+</testsuites>

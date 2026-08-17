@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.neoscoder.signora.core.media-release-17:/drawable/exo_rounded_rectangle.xml",
+        "source": "com.neoscoder.signora.core.media-media3-ui-1.11.0-13:/drawable/exo_rounded_rectangle.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.core.media-release-17:/drawable/notification_icon_background.xml",
+        "source": "com.neoscoder.signora.core.media-core-1.8.0-1:/drawable/notification_icon_background.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.core.media-release-17:/drawable/notification_bg_low.xml",
+        "source": "com.neoscoder.signora.core.media-core-1.8.0-1:/drawable/notification_bg_low.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.core.media-release-17:/drawable/notification_bg.xml",
+        "source": "com.neoscoder.signora.core.media-core-1.8.0-1:/drawable/notification_bg.xml"
+    },
+    {
+        "merged": "com.neoscoder.signora.core.media-release-17:/drawable/notification_tile_bg.xml",
+        "source": "com.neoscoder.signora.core.media-core-1.8.0-1:/drawable/notification_tile_bg.xml"
+    }
+]

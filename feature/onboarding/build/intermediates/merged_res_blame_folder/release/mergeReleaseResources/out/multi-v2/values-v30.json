@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.neoscoder.signora.feature.onboarding-release-52:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/2f1469a01cb1cf686d53597fd222f8e4/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.neoscoder.signora.feature.onboarding-mergeReleaseResources-50:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/2f1469a01cb1cf686d53597fd222f8e4/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

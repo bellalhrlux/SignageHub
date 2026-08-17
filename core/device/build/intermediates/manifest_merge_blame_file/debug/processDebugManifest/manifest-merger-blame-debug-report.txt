@@ -1,0 +1,57 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.neoscoder.signora.core.device" >
+4
+5    <uses-sdk android:minSdkVersion="29" />
+5-->INJECTED
+5-->INJECTED
+6
+7    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+7-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:4:5-81
+7-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:4:22-78
+8    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+8-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:5:5-79
+8-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:5:22-76
+9
+10    <application>
+10-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:7:5-28:19
+11        <receiver
+11-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:8:9-15:20
+12            android:name="com.neoscoder.signora.core.device.BootReceiver"
+12-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:9:13-41
+13            android:enabled="true"
+13-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:11:13-35
+14            android:exported="true" >
+14-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:10:13-36
+15            <intent-filter>
+15-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:12:13-14:29
+16                <action android:name="android.intent.action.BOOT_COMPLETED" />
+16-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:13:17-79
+16-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:13:25-76
+17            </intent-filter>
+18        </receiver>
+19        <receiver
+19-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:17:9-27:20
+20            android:name="com.neoscoder.signora.core.device.SignoraDeviceAdminReceiver"
+20-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:18:13-55
+21            android:exported="true"
+21-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:19:13-36
+22            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+22-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:20:13-70
+23            <meta-data
+23-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:21:13-23:56
+24                android:name="android.app.device_admin"
+24-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:22:17-56
+25                android:resource="@xml/device_admin" />
+25-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:23:17-53
+26
+27            <intent-filter>
+27-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:24:13-26:29
+28                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+28-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:25:17-82
+28-->/Users/bellal/Documents/Projects/Android/Signora/core/device/src/main/AndroidManifest.xml:25:25-79
+29            </intent-filter>
+30        </receiver>
+31    </application>
+32
+33</manifest>

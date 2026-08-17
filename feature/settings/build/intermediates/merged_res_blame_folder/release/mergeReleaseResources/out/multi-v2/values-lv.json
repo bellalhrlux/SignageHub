@@ -1,0 +1,150 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.neoscoder.signora.feature.settings-release-43:/values-lv/values-lv.xml",
+            "map": [
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/d076fecaa190386f2d7ae93402ad9266/transformed/ui/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "107,215,313,402,498,601,691,777,865,958,1042,1127,1214,1287,1377,1453,1530,1606,1684,1752",
+                        "endColumns": "107,97,88,95,102,89,85,87,92,83,84,86,72,89,75,76,75,77,67,125",
+                        "endOffsets": "210,308,397,493,596,686,772,860,953,1037,1122,1209,1282,1372,1448,1525,1601,1679,1747,1873"
+                    },
+                    "to": {
+                        "startLines": "2,10,11,12,13,14,24,25,26,27,28,29,30,31,32,33,34,36,37,38",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "107,946,1044,1133,1229,1332,2140,2226,2314,2407,2491,2576,2663,2736,2826,2902,2979,3156,3234,3302",
+                        "endColumns": "107,97,88,95,102,89,85,87,92,83,84,86,72,89,75,76,75,77,67,125",
+                        "endOffsets": "210,1039,1128,1224,1327,1417,2221,2309,2402,2486,2571,2658,2731,2821,2897,2974,3050,3229,3297,3423"
+                    }
+                },
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/c968ffc5bda627eb7a616a574bc8bfbb/transformed/core-1.16.0/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,153,255,355,456,563,671,786",
+                        "endColumns": "97,101,99,100,106,107,114,100",
+                        "endOffsets": "148,250,350,451,558,666,781,882"
+                    },
+                    "to": {
+                        "startLines": "3,4,5,6,7,8,9,35",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "215,313,415,515,616,723,831,3055",
+                        "endColumns": "97,101,99,100,106,107,114,100",
+                        "endOffsets": "308,410,510,611,718,826,941,3151"
+                    }
+                },
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/2e771d86b84b4f032f9f908775a3c840/transformed/foundation-release/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,145",
+                        "endColumns": "89,89",
+                        "endOffsets": "140,230"
+                    },
+                    "to": {
+                        "startLines": "39,40",
+                        "startColumns": "4,4",
+                        "startOffsets": "3428,3518",
+                        "endColumns": "89,89",
+                        "endOffsets": "3513,3603"
+                    }
+                },
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/43431c86c73ac520c329e777d9199e3a/transformed/media3-exoplayer-1.0.0-beta03/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,130,196,268,338,418,495,596,694",
+                        "endColumns": "74,65,71,69,79,76,100,97,78",
+                        "endOffsets": "125,191,263,333,413,490,591,689,768"
+                    },
+                    "to": {
+                        "startLines": "15,16,17,18,19,20,21,22,23",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "1422,1497,1563,1635,1705,1785,1862,1963,2061",
+                        "endColumns": "74,65,71,69,79,76,100,97,78",
+                        "endOffsets": "1492,1558,1630,1700,1780,1857,1958,2056,2135"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.neoscoder.signora.feature.settings-mergeReleaseResources-41:/values-lv/values-lv.xml",
+            "map": [
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/d076fecaa190386f2d7ae93402ad9266/transformed/ui/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "107,215,313,402,498,601,691,777,865,958,1042,1127,1214,1287,1377,1453,1530,1606,1684,1752",
+                        "endColumns": "107,97,88,95,102,89,85,87,92,83,84,86,72,89,75,76,75,77,67,125",
+                        "endOffsets": "210,308,397,493,596,686,772,860,953,1037,1122,1209,1282,1372,1448,1525,1601,1679,1747,1873"
+                    },
+                    "to": {
+                        "startLines": "2,10,11,12,13,14,24,25,26,27,28,29,30,31,32,33,34,36,37,38",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "107,946,1044,1133,1229,1332,2140,2226,2314,2407,2491,2576,2663,2736,2826,2902,2979,3156,3234,3302",
+                        "endColumns": "107,97,88,95,102,89,85,87,92,83,84,86,72,89,75,76,75,77,67,125",
+                        "endOffsets": "210,1039,1128,1224,1327,1417,2221,2309,2402,2486,2571,2658,2731,2821,2897,2974,3050,3229,3297,3423"
+                    }
+                },
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/c968ffc5bda627eb7a616a574bc8bfbb/transformed/core-1.16.0/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,153,255,355,456,563,671,786",
+                        "endColumns": "97,101,99,100,106,107,114,100",
+                        "endOffsets": "148,250,350,451,558,666,781,882"
+                    },
+                    "to": {
+                        "startLines": "3,4,5,6,7,8,9,35",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "215,313,415,515,616,723,831,3055",
+                        "endColumns": "97,101,99,100,106,107,114,100",
+                        "endOffsets": "308,410,510,611,718,826,941,3151"
+                    }
+                },
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/2e771d86b84b4f032f9f908775a3c840/transformed/foundation-release/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,145",
+                        "endColumns": "89,89",
+                        "endOffsets": "140,230"
+                    },
+                    "to": {
+                        "startLines": "39,40",
+                        "startColumns": "4,4",
+                        "startOffsets": "3428,3518",
+                        "endColumns": "89,89",
+                        "endOffsets": "3513,3603"
+                    }
+                },
+                {
+                    "source": "/Users/bellal/.gradle/caches/9.4.1/transforms/43431c86c73ac520c329e777d9199e3a/transformed/media3-exoplayer-1.0.0-beta03/res/values-lv/values-lv.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,130,196,268,338,418,495,596,694",
+                        "endColumns": "74,65,71,69,79,76,100,97,78",
+                        "endOffsets": "125,191,263,333,413,490,591,689,768"
+                    },
+                    "to": {
+                        "startLines": "15,16,17,18,19,20,21,22,23",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "1422,1497,1563,1635,1705,1785,1862,1963,2061",
+                        "endColumns": "74,65,71,69,79,76,100,97,78",
+                        "endOffsets": "1492,1558,1630,1700,1780,1857,1958,2056,2135"
+                    }
+                }
+            ]
+        }
+    ]
+}

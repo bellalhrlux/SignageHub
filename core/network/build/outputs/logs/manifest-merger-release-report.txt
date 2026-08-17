@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml:2:13-83
+INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml:2:13-83
+	package
+		INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml
+	xmlns:android
+		ADDED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml:2:23-81
+uses-sdk
+INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml reason: use-sdk injection requested
+INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml
+INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml
+	android:targetSdkVersion
+		INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml
+	android:minSdkVersion
+		INJECTED from /Users/bellal/Documents/Projects/Android/Signora/core/network/build/intermediates/tmp/ProcessLibraryManifest/release/tempAndroidManifest12017080272715300448.xml

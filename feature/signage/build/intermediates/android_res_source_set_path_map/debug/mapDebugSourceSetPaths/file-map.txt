@@ -1,0 +1,9 @@
+com.neoscoder.signora.feature.signage-pngs-0 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/build/generated/res/pngs/debug
+com.neoscoder.signora.feature.signage-updated_navigation_xml-1 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/build/generated/updated_navigation_xml/debug
+com.neoscoder.signora.feature.signage-mergeDebugResources-2 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.neoscoder.signora.feature.signage-mergeDebugResources-3 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.neoscoder.signora.feature.signage-debug-4 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/build/intermediates/merged_res/debug/mergeDebugResources
+com.neoscoder.signora.feature.signage-debug-5 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/build/intermediates/packaged_res/debug/packageDebugResources
+com.neoscoder.signora.feature.signage-debug-6 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/src/debug/res
+com.neoscoder.signora.feature.signage-main-7 /Users/bellal/Documents/Projects/Android/Signora/feature/signage/src/main/res
+gradleHome-0 /Users/bellal/.gradle

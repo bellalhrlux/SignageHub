@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="/Users/bellal/Documents/Projects/Android/Signora/core/common"
+    name=":core:common"
+    type="LIBRARY"
+    maven="Signora.core:common:unspecified"
+    agpVersion="9.2.1"
+    buildFolder="build"
+    bootClassPath="/Users/bellal/Library/Android/sdk/platforms/android-37.1/android.jar:/Users/bellal/Library/Android/sdk/build-tools/36.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-37.1"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>
