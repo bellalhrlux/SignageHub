@@ -31,6 +31,21 @@
                 <category android:name="android.intent.category.LAUNCHER" />
                 <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
             </intent-filter>
+
+            <!--
+              Registers Signora as a selectable Home-app candidate (Phase 1
+              boot auto-launch). This alone does NOT enforce kiosk mode: the
+              user can still pick a different default Home app at any time
+              via Settings, and Back/Recents/Settings remain reachable unless
+              Lock Task Mode (Device Owner) is separately configured — see
+              docs/DEVICE_PROVISIONING.md's Phase 2 kiosk section.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
         </activity>
 
         <!-- We provide our own Configuration (Hilt-injected WorkerFactory) in
