@@ -1,2 +1,0 @@
-08-16 11:16:37.694 14141 14158 I TestRunner: started: reUpsertingAMediaFileDoesNotDeleteContentThatReferencesIt(com.neoscoder.signora.core.database.UpsertPreservesForeignKeyChildrenTest)
-08-16 11:16:37.837 14141 14158 I TestRunner: finished: reUpsertingAMediaFileDoesNotDeleteContentThatReferencesIt(com.neoscoder.signora.core.database.UpsertPreservesForeignKeyChildrenTest)

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.neoscoder.signora.core.security.SecureDeviceIdentityStoreTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-08-16T11:32:28.801Z" hostname="MAC-BELLAL-HOSSAIN-X.local" time="0.012">
-  <properties/>
-  <testcase name="installation id is generated once and stays stable" classname="com.neoscoder.signora.core.security.SecureDeviceIdentityStoreTest" time="0.009"/>
-  <testcase name="auth token round-trips and is absent until saved" classname="com.neoscoder.signora.core.security.SecureDeviceIdentityStoreTest" time="0.0"/>
-  <testcase name="different stores over the same backing storage see the same installation id" classname="com.neoscoder.signora.core.security.SecureDeviceIdentityStoreTest" time="0.0"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

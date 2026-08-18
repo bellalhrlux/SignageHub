@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.neoscoder.signora.feature.diagnostics.domain.CurrentPlaylistLookupTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-08-17T03:51:55.742Z" hostname="MAC-BELLAL-HOSSAIN-X.local" time="0.036">
-  <properties/>
-  <testcase name="finds the playlist containing the currently-playing item" classname="com.neoscoder.signora.feature.diagnostics.domain.CurrentPlaylistLookupTest" time="0.03"/>
-  <testcase name="returns null when nothing is currently playing" classname="com.neoscoder.signora.feature.diagnostics.domain.CurrentPlaylistLookupTest" time="0.0"/>
-  <testcase name="returns null when the playing item isn't in any playlist" classname="com.neoscoder.signora.feature.diagnostics.domain.CurrentPlaylistLookupTest" time="0.0"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

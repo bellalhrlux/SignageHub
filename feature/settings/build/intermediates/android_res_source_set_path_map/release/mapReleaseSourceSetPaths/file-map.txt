@@ -1,9 +1,0 @@
-com.neoscoder.signora.feature.settings-pngs-0 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/build/generated/res/pngs/release
-com.neoscoder.signora.feature.settings-updated_navigation_xml-1 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/build/generated/updated_navigation_xml/release
-com.neoscoder.signora.feature.settings-mergeReleaseResources-2 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
-com.neoscoder.signora.feature.settings-mergeReleaseResources-3 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
-com.neoscoder.signora.feature.settings-release-4 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/build/intermediates/merged_res/release/mergeReleaseResources
-com.neoscoder.signora.feature.settings-release-5 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/build/intermediates/packaged_res/release/packageReleaseResources
-com.neoscoder.signora.feature.settings-main-6 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/src/main/res
-com.neoscoder.signora.feature.settings-release-7 /Users/bellal/Documents/Projects/Android/Signora/feature/settings/src/release/res
-gradleHome-0 /Users/bellal/.gradle

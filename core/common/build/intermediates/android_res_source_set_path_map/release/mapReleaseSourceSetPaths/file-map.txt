@@ -1,9 +1,0 @@
-com.neoscoder.signora.core.common-pngs-0 /Users/bellal/Documents/Projects/Android/Signora/core/common/build/generated/res/pngs/release
-com.neoscoder.signora.core.common-updated_navigation_xml-1 /Users/bellal/Documents/Projects/Android/Signora/core/common/build/generated/updated_navigation_xml/release
-com.neoscoder.signora.core.common-mergeReleaseResources-2 /Users/bellal/Documents/Projects/Android/Signora/core/common/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
-com.neoscoder.signora.core.common-mergeReleaseResources-3 /Users/bellal/Documents/Projects/Android/Signora/core/common/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
-com.neoscoder.signora.core.common-release-4 /Users/bellal/Documents/Projects/Android/Signora/core/common/build/intermediates/merged_res/release/mergeReleaseResources
-com.neoscoder.signora.core.common-release-5 /Users/bellal/Documents/Projects/Android/Signora/core/common/build/intermediates/packaged_res/release/packageReleaseResources
-com.neoscoder.signora.core.common-main-6 /Users/bellal/Documents/Projects/Android/Signora/core/common/src/main/res
-com.neoscoder.signora.core.common-release-7 /Users/bellal/Documents/Projects/Android/Signora/core/common/src/release/res
-gradleHome-0 /Users/bellal/.gradle

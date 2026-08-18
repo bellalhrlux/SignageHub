@@ -1,2 +1,0 @@
--keep,allowobfuscation,allowshrinking class com.neoscoder.signora.feature.signage.SignageViewModel
--keep,allowobfuscation,allowshrinking class com.neoscoder.signora.feature.signage.SignageViewModel

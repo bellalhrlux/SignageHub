@@ -1,5 +1,0 @@
-08-16 17:15:56.819  7679  7709 I TestRunner: started: observeWithItems_returnsItemsSortedByPosition(com.neoscoder.signora.core.database.PlaylistDaoTest)
-08-16 17:15:56.859  7679  7711 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
-08-16 17:15:56.894  7679  7714 I e.database.test: hiddenapi: Accessing hidden method Landroid/database/sqlite/SQLiteDatabase;->getThreadSession()Landroid/database/sqlite/SQLiteSession; (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase; (domain=app) using reflection: allowed
-08-16 17:15:56.895  7679  7714 I e.database.test: hiddenapi: Accessing hidden method Landroid/database/sqlite/SQLiteSession;->beginTransaction(ILandroid/database/sqlite/SQLiteTransactionListener;ILandroid/os/CancellationSignal;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase; (domain=app) using reflection: allowed
-08-16 17:15:56.903  7679  7709 I TestRunner: finished: observeWithItems_returnsItemsSortedByPosition(com.neoscoder.signora.core.database.PlaylistDaoTest)

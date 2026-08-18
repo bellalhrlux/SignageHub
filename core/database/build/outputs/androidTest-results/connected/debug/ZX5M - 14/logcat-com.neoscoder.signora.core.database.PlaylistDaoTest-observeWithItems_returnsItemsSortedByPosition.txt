@@ -1,6 +1,0 @@
-08-16 11:16:37.291 14141 14158 I TestRunner: started: observeWithItems_returnsItemsSortedByPosition(com.neoscoder.signora.core.database.PlaylistDaoTest)
-08-16 11:16:37.347   482   814 D XJ_voice_1.2.1:  find_hidraw_path 4 /dev/hidraw0
-08-16 11:16:37.347   482   814 D XJ_voice_1.2.1: file:/dev/hidraw0 , vendor = 2B54 , product = 1600 ,pid = 1600
-08-16 11:16:37.647 14141 14187 W e.database.test: Accessing hidden method Landroid/database/sqlite/SQLiteDatabase;->getThreadSession()Landroid/database/sqlite/SQLiteSession; (unsupported, reflection, allowed)
-08-16 11:16:37.647 14141 14187 W e.database.test: Accessing hidden method Landroid/database/sqlite/SQLiteSession;->beginTransaction(ILandroid/database/sqlite/SQLiteTransactionListener;ILandroid/os/CancellationSignal;)V (unsupported, reflection, allowed)
-08-16 11:16:37.688 14141 14158 I TestRunner: finished: observeWithItems_returnsItemsSortedByPosition(com.neoscoder.signora.core.database.PlaylistDaoTest)

@@ -1,9 +1,0 @@
-com.neoscoder.signora.core.media-pngs-0 /Users/bellal/Documents/Projects/Android/Signora/core/media/build/generated/res/pngs/debug
-com.neoscoder.signora.core.media-updated_navigation_xml-1 /Users/bellal/Documents/Projects/Android/Signora/core/media/build/generated/updated_navigation_xml/debug
-com.neoscoder.signora.core.media-mergeDebugResources-2 /Users/bellal/Documents/Projects/Android/Signora/core/media/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
-com.neoscoder.signora.core.media-mergeDebugResources-3 /Users/bellal/Documents/Projects/Android/Signora/core/media/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
-com.neoscoder.signora.core.media-debug-4 /Users/bellal/Documents/Projects/Android/Signora/core/media/build/intermediates/merged_res/debug/mergeDebugResources
-com.neoscoder.signora.core.media-debug-5 /Users/bellal/Documents/Projects/Android/Signora/core/media/build/intermediates/packaged_res/debug/packageDebugResources
-com.neoscoder.signora.core.media-debug-6 /Users/bellal/Documents/Projects/Android/Signora/core/media/src/debug/res
-com.neoscoder.signora.core.media-main-7 /Users/bellal/Documents/Projects/Android/Signora/core/media/src/main/res
-gradleHome-0 /Users/bellal/.gradle
