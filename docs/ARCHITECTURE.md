@@ -253,23 +253,15 @@ two different mechanisms, not one reactive one).
 
 ## Device management (Phase 6)
 
-**Kiosk**: `core:device`'s `KioskManager` calls the standard
-`Activity.startLockTask()`/`stopLockTask()` — the *same* call whether or not
-the app is Device Owner-provisioned. Without provisioning it's meant to be
-ordinary OS screen pinning (user-confirmable, user-dismissible); with it (see
-`docs/DEVICE_PROVISIONING.md` — provisioning is documented, never executed
-automatically, since it's a one-way device change), `KioskManager`
-self-allowlists via `setLockTaskPackages` and the identical call becomes
-silent, enforced kiosk. **Verified on-device**: on the Android TV emulator
-(non-Device-Owner), `startLockTask()` returns without throwing but
-`LockTaskController` never actually reports a locked state — leanback has no
-SystemUI surface to show the phone-style pinning confirmation on, so
-non-provisioned kiosk enforcement doesn't visibly work on TV hardware in
-practice (documented in `docs/DEVICE_PROVISIONING.md`'s known-limitations
-section; the code is calling the correct, documented API regardless).
-`AppNavigation`'s `SignoraNavHost` tracks the current back-stack route (not
-just the boot-time destination) to engage/release lock task as it
-enters/leaves the Signage route, however it got there.
+**Kiosk**: superseded by the ad hoc Kiosk Phase 1/2 work below — see
+"Kiosk & boot: HOME role, Device Owner, Lock Task" after Phase 7. The
+short version: `KioskManager.startLockTask()` now only ever does anything
+when the app is Device Owner-provisioned; a non-provisioned device is plain
+"Normal/Launcher" (Phase 1's HOME role only), matching the on-device finding
+below that non-owner screen pinning never functionally engaged on TV hardware
+anyway. `AppNavigation`'s `SignoraNavHost` tracks the current back-stack
+route to engage lock task on entering Signage — see the Kiosk section for why
+it deliberately does **not** auto-release it on leaving Signage.
 
 **Admin escape**: kiosk mode traps a normal user in signage by design, so
 `MainActivity.onKeyLongPress` calls `AppViewModel.requestAdminAccess()` on
@@ -358,6 +350,103 @@ rule as `ContentDownloader`'s per-item error isolation.
 the spec's fake-backend checklist), deterministically: a `SYNC_NOW` every 4th
 heartbeat if nothing is already pending, cleared on acknowledgment — same
 modulo-counter style as its existing auth/network-error simulation.
+
+## Kiosk & boot: HOME role, Device Owner, Lock Task (ad hoc, post-Phase-7)
+
+Requested outside the numbered phase sequence, after Phase 7: reliable
+boot-to-signage with real kiosk enforcement. Two independent mechanisms,
+often confused with each other — this section exists specifically to keep
+them straight, per the user's explicit instruction not to claim HOME+DEFAULT
+alone provides kiosk security.
+
+**HOME role (boot auto-launch, no enforcement)**: `MainActivity`'s manifest
+gained a second intent filter (`android.intent.category.HOME` + `DEFAULT`,
+alongside the existing `LAUNCHER`/`LEANBACK_LAUNCHER` one), making Signora a
+selectable Home-app candidate. That's a static, declarative eligibility flag
+only — nothing about it *assigns* the role. Which app actually answers
+`ACTION_MAIN`/`HOME` is tracked by Android's `RoleManager` as a single
+runtime OS setting (persisted independently of any app, surviving reboots),
+changeable only by the user (Settings, or the system's own Home-picker
+dialog) or a privileged caller (`adb shell cmd role add-role-holder
+android.app.role.HOME <package>` — same privilege class as `set-home-activity`,
+not something a regular app can do to itself). **Verified on real hardware**
+(Amlogic ZX5M, `com.android.launcher3` as its original launcher — a generic
+AOSP box, not Google-TV-certified): assigning the role + a *graceful* reboot
+reliably auto-launches Signora with zero manual interaction after boot.
+**Also verified**: an abrupt power cut (unplug/replug) is not equivalent —
+this box's firmware has a "resume last foreground app" recovery behavior on
+unclean shutdown that bypasses normal Home resolution entirely; a graceful
+`adb reboot` (or the device's own Settings → Restart) is required to observe
+the real Home-role behavior. **Also verified, and explicitly documented
+since Google TV behaves differently**: on a Google-TV-*certified* image (the
+`sdk_google_atv64_arm64` emulator), the system TV Launcher refuses to yield
+even after `RoleManager` reports Signora as the role holder — a platform
+restriction on certified builds, not a Signora defect.
+
+HOME role alone provides **zero enforcement**: Back/Recents/Settings all
+still work normally, and any user can pick a different Home app at any time.
+That's exactly what the next mechanism is for.
+
+**Device Owner + Lock Task (real enforcement)**: `SignoraDeviceAdminReceiver`
++ `res/xml/device_admin.xml` (both already existed from Phase 6, reused
+verbatim — the component `dpm set-device-owner` needs to designate) plus
+`KioskManager.isDeviceOwner` (queries `DevicePolicyManager.isDeviceOwnerApp`
+at runtime — **never** inferred from build type or from the APK simply being
+installed) gate everything real. `KioskManager.startLockTask()` now does
+*nothing at all* on a non-provisioned device (logged, not attempted) —
+"Normal/Launcher" per the diagram this phase was scoped against — rather
+than Phase 6's screen-pinning fallback, since that pinning never
+functionally engaged on this project's TV hardware anyway (see the
+Phase 6 section above) and the new gating matches the production model
+exactly: every non-trivial kiosk behavior requires Device Owner, full stop.
+When `isDeviceOwner`, `startLockTask()` also calls:
+- `setLockTaskFeatures(admin, LOCK_TASK_FEATURE_SYSTEM_INFO)` — Lock Task's
+  *default* (no features enabled) already blocks Home, Recents,
+  Notifications and Overview entirely; this one addition only keeps the
+  status-bar clock/system-info readable for an operator glancing at the box.
+  It does not expose the notification shade or quick settings, so it opens
+  no escape route.
+- `addUserRestriction(DISALLOW_SAFE_BOOT)` — Safe Mode disables every
+  third-party app, dropping straight to the system launcher; it's the
+  single most common way to bypass any kiosk launcher, so disallowing it is
+  close to mandatory for a real deployment.
+- `addUserRestriction(DISALLOW_FACTORY_RESET)` — defense in depth for any
+  factory-reset path that doesn't go through Settings (which Lock Task
+  already makes unreachable). Both restrictions are cleared automatically by
+  Android when Device Owner is removed — see `docs/DEVICE_PROVISIONING.md`.
+
+**Fixed a real hidden-backdoor bug found while implementing this**:
+`AppNavigation`'s route-reactive effect used to call `stopLockTask()` any
+time the current route wasn't Signage — including the admin-escape
+navigation to Diagnostics. That meant, in *every* build including release,
+long-press OK/Select silently exited Lock Task Mode as a side effect of
+viewing Diagnostics. Fixed: the effect now only ever *engages* Lock Task on
+entering Signage; it never auto-releases it. Diagnostics is in-app Compose
+navigation within the same Activity/task, so viewing it was never something
+that actually required releasing Lock Task Mode.
+
+**Development vs. Production kiosk**: identical up through Device Owner +
+Lock Task engagement — the only difference is whether an *exit* exists, and
+that's gated by `BuildConfig.DEBUG` (`app/build.gradle.kts` opts into
+`buildFeatures.buildConfig` for exactly this), never by Device Owner status
+(which stays purely a runtime provisioning check, per the spec's explicit
+warning not to conflate the two). `feature:diagnostics`'s `DiagnosticsScreen`
+takes `showExitKioskAction`/`onExitKiosk` params; `AppNavigation` passes
+`BuildConfig.DEBUG` and `{ kioskManager.stopLockTask(activity) }` — the
+*only* code path anywhere in the app that can release Lock Task Mode. In a
+release build this is unreachable at runtime (`BuildConfig.DEBUG` is a
+compile-time `false`); note the app's release build type currently has R8
+optimization disabled (`optimization { enable = false }` in
+`app/build.gradle.kts`), so this is "unreachable," not literally stripped
+from the APK's bytecode — worth knowing precisely, not overclaiming. The
+Diagnostics screen also surfaces `isDeviceOwner`/`isLockTaskActive`
+read-only, for operator visibility.
+
+Real Device Owner-provisioned Lock Task enforcement (the "no normal exit"
+guarantee) has not been verified on a provisioned device as of this
+writing — that requires the separate, manual, explicitly-approved
+provisioning step in `docs/DEVICE_PROVISIONING.md`, deliberately never done
+against the shared development device.
 
 ## What's still deliberately not present
 

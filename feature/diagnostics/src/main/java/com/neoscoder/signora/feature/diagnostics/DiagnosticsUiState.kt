@@ -13,4 +13,6 @@ data class DiagnosticsUiState(
     val currentPlaylistName: String? = null,
     val currentContentId: String? = null,
     val lastError: String? = null,
+    val isDeviceOwner: Boolean = false,
+    val isLockTaskActive: Boolean = false,
 )

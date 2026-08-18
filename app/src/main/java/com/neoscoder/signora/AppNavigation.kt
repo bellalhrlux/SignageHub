@@ -35,16 +35,20 @@ fun SignoraNavHost(viewModel: AppViewModel = hiltViewModel()) {
             }
             val activity = LocalActivity.current ?: error("SignoraNavHost must be hosted by an Activity")
 
-            // Kiosk lock task tracks the current route, not just the boot-time
-            // destination — it engages entering Signage and releases leaving it,
-            // regardless of which path (onboarding completion, admin escape,
-            // back navigation) got us there.
+            // Kiosk lock task engages on entering Signage, whichever path got
+            // us there (onboarding completion, back navigation from
+            // Diagnostics, ...). It is deliberately NOT released just because
+            // the route changes away from Signage: Diagnostics is in-app
+            // Compose navigation within this same Activity/task, so viewing
+            // it never requires releasing Lock Task Mode. The only way Lock
+            // Task Mode is ever released is the explicit, debug-build-only
+            // exit action wired into diagnosticsScreen() below — anything
+            // else here would be exactly the kind of hidden production
+            // kiosk-exit backdoor Phase 2 exists to prevent.
             val currentBackStackEntry by navController.currentBackStackEntryAsState()
             LaunchedEffect(currentBackStackEntry) {
-                when (currentBackStackEntry?.destination?.route) {
-                    AppStartDestination.Signage.ROUTE -> viewModel.kioskManager.startLockTask(activity)
-                    null -> Unit
-                    else -> viewModel.kioskManager.stopLockTask(activity)
+                if (currentBackStackEntry?.destination?.route == AppStartDestination.Signage.ROUTE) {
+                    viewModel.kioskManager.startLockTask(activity)
                 }
             }
 
@@ -63,7 +67,10 @@ fun SignoraNavHost(viewModel: AppViewModel = hiltViewModel()) {
                         }
                     },
                 )
-                diagnosticsScreen()
+                diagnosticsScreen(
+                    showExitKioskAction = BuildConfig.DEBUG,
+                    onExitKiosk = { viewModel.kioskManager.stopLockTask(activity) },
+                )
                 settingsScreen()
             }
         }

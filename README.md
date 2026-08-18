@@ -7,17 +7,20 @@ managed Android appliance, not a conventional mobile app.
 
 ## Status
 
-**Phase 7 of 9 complete: remote command abstraction.** Reaching signage now
-engages real kiosk lock task (screen pinning without Device Owner, silent
-enforced kiosk with it — see `docs/DEVICE_PROVISIONING.md`); a long-press of
-the remote's OK/Select button is the admin escape into a real Diagnostics
-screen (device ID, network, storage, sync status, current playlist/content,
-last error); `BootReceiver` handles `BOOT_COMPLETED`; a periodic
-`HeartbeatWorker` exercises the `heartbeat` endpoint; and remote commands
-(`SYNC_NOW`, `RESTART_APP`, `REBOOT_DEVICE`, `CLEAR_CACHE`) returned by that
-heartbeat are now dispatched through a transport-agnostic
-`DeviceCommandHandler` and acknowledged back to the (fake) backend. See
-`docs/ARCHITECTURE.md`.
+**Phase 7 of 9 complete: remote command abstraction**, plus post-Phase-7
+kiosk work (requested separately, outside the numbered phases): a periodic
+`HeartbeatWorker` exercises the `heartbeat` endpoint; remote commands
+(`SYNC_NOW`, `RESTART_APP`, `REBOOT_DEVICE`, `CLEAR_CACHE`) are dispatched
+through a transport-agnostic `DeviceCommandHandler`; Signora can be set as
+the device's default Home app for boot auto-launch (**verified on real
+Amlogic ZX5M hardware**); and real kiosk enforcement (Device Owner + Lock
+Task Mode, with a debug-only "Exit Kiosk" escape and no exit at all in
+release) is implemented and documented but not yet verified on a
+Device-Owner-provisioned device — see `docs/DEVICE_PROVISIONING.md` for the
+manual provisioning/recovery procedures. Long-press of the remote's
+OK/Select button reaches a real Diagnostics screen (device ID, network,
+storage, sync status, current playlist/content, last error, Device
+Owner/Lock Task status). See `docs/ARCHITECTURE.md`.
 
 ## Requirements
 

@@ -1,14 +1,17 @@
 package com.neoscoder.signora.feature.diagnostics
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.neoscoder.signora.core.device.DeviceHealthManager
+import com.neoscoder.signora.core.device.KioskManager
 import com.neoscoder.signora.core.media.SignagePlayerManager
 import com.neoscoder.signora.core.model.repository.DeviceRepository
 import com.neoscoder.signora.core.model.repository.PlaylistRepository
 import com.neoscoder.signora.core.model.repository.SyncRepository
 import com.neoscoder.signora.feature.diagnostics.domain.findPlaylistNameForContent
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -19,15 +22,19 @@ import javax.inject.Inject
 
 @HiltViewModel
 class DiagnosticsViewModel @Inject constructor(
+    @ApplicationContext context: Context,
     deviceRepository: DeviceRepository,
     syncRepository: SyncRepository,
     playlistRepository: PlaylistRepository,
     signagePlayerManager: SignagePlayerManager,
     deviceHealthManager: DeviceHealthManager,
+    kioskManager: KioskManager,
 ) : ViewModel() {
 
     // Storage/network/uptime aren't naturally a Flow source — same ticker
-    // pattern as SignageViewModel's schedule-transition tick.
+    // pattern as SignageViewModel's schedule-transition tick. Also doubles
+    // as the tick for kiosk state (Device Owner / Lock Task), which are
+    // likewise plain synchronous reads, not Flow sources.
     private val healthTicker = flow {
         while (true) {
             emit(deviceHealthManager.snapshot())
@@ -55,6 +62,8 @@ class DiagnosticsViewModel @Inject constructor(
             currentPlaylistName = findPlaylistNameForContent(playlists, playerState.currentItem?.id),
             currentContentId = playerState.currentItem?.id,
             lastError = syncJob?.errorMessage,
+            isDeviceOwner = kioskManager.isDeviceOwner,
+            isLockTaskActive = kioskManager.isLockTaskActive(context),
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), DiagnosticsUiState())
 

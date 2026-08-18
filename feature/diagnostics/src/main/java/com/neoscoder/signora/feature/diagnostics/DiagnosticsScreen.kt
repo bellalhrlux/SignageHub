@@ -10,6 +10,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.tv.material3.Button
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
@@ -18,11 +19,19 @@ import java.time.format.DateTimeFormatter
 
 /**
  * Internal/admin screen reached via the kiosk admin-access escape (long-press
- * Back). Read-only — everything here is derived state, nothing is editable.
+ * OK/Select). Otherwise read-only — the only interactive element is the
+ * dev-only "Exit Kiosk" action, which is compiled out entirely in release
+ * builds by the caller ([showExitKioskAction] is always `BuildConfig.DEBUG`
+ * from `app`'s `AppNavigation`, never derived here).
  */
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
-fun DiagnosticsScreen(modifier: Modifier = Modifier, viewModel: DiagnosticsViewModel = hiltViewModel()) {
+fun DiagnosticsScreen(
+    modifier: Modifier = Modifier,
+    showExitKioskAction: Boolean = false,
+    onExitKiosk: () -> Unit = {},
+    viewModel: DiagnosticsViewModel = hiltViewModel(),
+) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     Surface(modifier = modifier.fillMaxSize()) {
@@ -45,6 +54,14 @@ fun DiagnosticsScreen(modifier: Modifier = Modifier, viewModel: DiagnosticsViewM
             DiagnosticsRow("Current playlist", uiState.currentPlaylistName ?: "—")
             DiagnosticsRow("Current content", uiState.currentContentId ?: "—")
             DiagnosticsRow("Last error", uiState.lastError ?: "None")
+            DiagnosticsRow("Device Owner", if (uiState.isDeviceOwner) "Yes" else "No")
+            DiagnosticsRow("Lock task active", if (uiState.isLockTaskActive) "Yes" else "No")
+
+            if (showExitKioskAction) {
+                Button(onClick = onExitKiosk) {
+                    Text(text = "Exit Kiosk (Dev)")
+                }
+            }
         }
     }
 }

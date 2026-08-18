@@ -6,8 +6,11 @@ import com.neoscoder.signora.feature.diagnostics.DiagnosticsScreen
 
 const val DIAGNOSTICS_ROUTE = "diagnostics"
 
-fun NavGraphBuilder.diagnosticsScreen() {
+fun NavGraphBuilder.diagnosticsScreen(
+    showExitKioskAction: Boolean = false,
+    onExitKiosk: () -> Unit = {},
+) {
     composable(DIAGNOSTICS_ROUTE) {
-        DiagnosticsScreen()
+        DiagnosticsScreen(showExitKioskAction = showExitKioskAction, onExitKiosk = onExitKiosk)
     }
 }
